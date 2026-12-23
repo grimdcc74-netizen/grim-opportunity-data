@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-22T07:41:45+01:00",
+  "generatedAt": "2026-12-23T08:09:27+01:00",
   "source": "GRIM Opportunity Radar — daily verified scan",
   "opportunities": [
     {
@@ -19683,13 +19683,13 @@
       "publishedDateSource": "Data corroborata da WorkAcross; non esposta nell’ATS ufficiale",
       "applicationOpenDate": null,
       "firstSeen": "2026-12-05",
-      "lastVerifiedAt": "2026-12-22T07:41:45+01:00",
-      "sourceCheckedAt": "2026-12-22T07:41:45+01:00",
-      "lastChangedAt": "2026-12-21T08:24:22+01:00",
-      "liveStatus": "LIVE",
-      "applicationStatus": "OPEN",
-      "changeType": "UNCHANGED",
-      "changeSummary": "ATS ufficiale ancora attivo; deadline del 22 dicembre 2026 corroborata da WorkAcross.",
+      "lastVerifiedAt": "2026-12-23T08:09:27+01:00",
+      "sourceCheckedAt": "2026-12-23T08:09:27+01:00",
+      "lastChangedAt": "2026-12-23T08:09:27+01:00",
+      "liveStatus": "CLOSED",
+      "applicationStatus": "CLOSED",
+      "changeType": "CLOSED",
+      "changeSummary": "Scadenza verificata del 22 dicembre 2026 trascorsa; il record viene chiuso anche se il form ATS ufficiale è ancora tecnicamente raggiungibile.",
       "tag": "VACANCY",
       "isNew": false,
       "summary": "Creazione di matte painting fotorealistici, background ed environment 2.5D integrati con asset CG per il lungometraggio animato TAD 4.",
@@ -19748,8 +19748,8 @@
       "deadline": "2026-12-22",
       "deadlineTimezone": "Europe/Madrid; orario non pubblicato",
       "deadlineEuropeRome": "2026-12-22",
-      "daysRemaining": 0,
-      "urgency": "CRITICAL",
+      "daysRemaining": -1,
+      "urgency": "CLOSED",
       "applicationFeeAmount": null,
       "applicationFeeCurrency": null,
       "compensationAmount": null,
@@ -19763,7 +19763,7 @@
       "contactPhone": null,
       "questionsOrContactUrl": "https://lightbox-animation-studios.jobs.personio.com/",
       "verification": "CORROBORATED",
-      "verificationNotes": "ATS Personio ufficiale e pulsante Apply verificati il 22 dicembre 2026; WorkAcross indica la deadline di oggi, non pubblicata dalla fonte primaria.",
+      "verificationNotes": "Pagina ufficiale Personio ricontrollata il 23 dicembre 2026: il form risulta ancora raggiungibile, ma la deadline corroborata del 22 dicembre 2026 è trascorsa; chiusura applicata secondo le regole del feed.",
       "applicationEffort": "MEDIUM",
       "applicationReadiness": "MEDIUM",
       "materialsFitScore": 4,
@@ -19887,8 +19887,8 @@
       "publishedDateSource": "Data non esposta dalla fonte ufficiale",
       "applicationOpenDate": null,
       "firstSeen": "2026-12-06",
-      "lastVerifiedAt": "2026-12-10T07:58:22+01:00",
-      "sourceCheckedAt": "2026-12-10T07:58:22+01:00",
+      "lastVerifiedAt": "2026-12-23T08:09:27+01:00",
+      "sourceCheckedAt": "2026-12-23T08:09:27+01:00",
       "lastChangedAt": "2026-12-06T07:50:55+01:00",
       "liveStatus": "LIVE",
       "applicationStatus": "OPEN",
@@ -19968,7 +19968,7 @@
       "contactPhone": "+420 271 722 121",
       "questionsOrContactUrl": "https://www.upp.cz/careers/matte-painter/",
       "verification": "PRIMARY",
-      "verificationNotes": "Pagina careers ufficiale UPP verificata il 6 dicembre 2026: form Apply Now attivo; ruolo Film & TV a Praga, 3+ anni. Nessuna deadline pubblicata.",
+      "verificationNotes": "Career page ufficiale UPP e form del Matte Painter Film & TV riconfermati il 23 dicembre 2026; ruolo shot-based distinto dal DMP advertising e dagli environment.",
       "applicationEffort": "MEDIUM",
       "remotePolicy": "On-site a Praga",
       "displayOrder": 221
@@ -19990,8 +19990,8 @@
       "publishedDateSource": "Data non esposta dalla fonte ufficiale",
       "applicationOpenDate": null,
       "firstSeen": "2026-12-06",
-      "lastVerifiedAt": "2026-12-11T08:11:36+01:00",
-      "sourceCheckedAt": "2026-12-11T08:11:36+01:00",
+      "lastVerifiedAt": "2026-12-23T08:09:27+01:00",
+      "sourceCheckedAt": "2026-12-23T08:09:27+01:00",
       "lastChangedAt": "2026-12-06T07:50:55+01:00",
       "liveStatus": "LIVE",
       "applicationStatus": "OPEN",
@@ -20073,7 +20073,7 @@
       "contactPhone": "+420 271 722 121",
       "questionsOrContactUrl": "https://www.upp.cz/careers/senior-dmp-artist/",
       "verification": "PRIMARY",
-      "verificationNotes": "Pagina careers ufficiale UPP verificata il 6 dicembre 2026: form Apply Now attivo; ruolo Senior DMP Advertising a Praga. Photoshop e Blender richiesti, inglese fluente. Nessuna deadline pubblicata.",
+      "verificationNotes": "Career page ufficiale UPP e form del Senior DMP Artist Advertising riconfermati il 23 dicembre 2026; ruolo diretto sugli shot distinto dagli environment generalist.",
       "applicationEffort": "MEDIUM",
       "remotePolicy": "On-site a Praga",
       "displayOrder": 222
@@ -21002,8 +21002,8 @@
       "lastChangedAt": "2026-12-22T07:41:45+01:00",
       "liveStatus": "CLOSED",
       "applicationStatus": "CLOSED",
-      "changeType": "CLOSED",
-      "changeSummary": "La deadline ufficiale del 21 dicembre alle 23:59 CET è trascorsa; call chiusa.",
+      "changeType": "UNCHANGED",
+      "changeSummary": null,
       "tag": "OPEN_CALL",
       "isNew": false,
       "summary": "Residenza interamente finanziata per un duo o collettivo che sviluppi un progetto digitale, multimediale o transmediale in dialogo con la ricerca scientifica del CERN.",
@@ -23610,8 +23610,8 @@
       "publishedAt": "2026-10-01",
       "publishedDateSource": "Data ufficiale di apertura",
       "firstSeen": "2026-12-19",
-      "lastVerifiedAt": "2026-12-22T07:41:45+01:00",
-      "sourceCheckedAt": "2026-12-22T07:41:45+01:00",
+      "lastVerifiedAt": "2026-12-23T08:09:27+01:00",
+      "sourceCheckedAt": "2026-12-23T08:09:27+01:00",
       "lastChangedAt": "2026-12-21T08:24:22+01:00",
       "liveStatus": "LIVE",
       "applicationStatus": "OPEN",
@@ -23677,7 +23677,7 @@
       "deadline": "2026-12-27T23:59:00+01:00",
       "deadlineTimezone": "Europe/Rome / fuso locale del candidato",
       "deadlineEuropeRome": "2026-12-27T23:59:00+01:00",
-      "daysRemaining": 5,
+      "daysRemaining": 4,
       "urgency": "URGENT",
       "funding": "Volo A/R, alloggio privato, studio e workshop, A$500 di produzione, networking e supporto visto.",
       "compensationAmount": 500,
@@ -23691,7 +23691,7 @@
       "contactPhone": null,
       "questionsOrContactUrl": "https://www.culturefocus.com.au/down-the-lane-residency-2027",
       "verification": "PRIMARY",
-      "verificationNotes": "Pagina ufficiale Culture Focus e pulsante Apply Now verificati il 22 dicembre 2026: deadline estesa al 27 dicembre, mezzanotte nel fuso locale del candidato.",
+      "verificationNotes": "Pagina ufficiale Culture Focus e pulsante Apply Now verificati il 23 dicembre 2026: deadline estesa al 27 dicembre, mezzanotte nel fuso locale del candidato.",
       "applicationEffort": "HIGH",
       "applicationReadiness": "PARTIAL",
       "materialsFitScore": null,
@@ -24148,10 +24148,10 @@
       "lastChangedAt": "2026-12-22T07:41:45+01:00",
       "liveStatus": "LIVE",
       "applicationStatus": "OPEN",
-      "changeType": "NEW",
-      "changeSummary": "Nuova vacancy ufficiale Outpost VFX per Senior Environment Generalist freelance a Mumbai.",
+      "changeType": "UNCHANGED",
+      "changeSummary": null,
       "tag": "JOB",
-      "isNew": true,
+      "isNew": false,
       "summary": "Creazione di ambienti high-end per film e produzioni episodiche, con asset, sculpt, texturing, lookdev e scattering procedurale in Houdini.",
       "relevance": "Match diretto con Matte Painter / Environment Generalist nelle pipeline cinematografiche strutturate; il focus è environment 3D completo, non matte painting shot-based né semplice 3D modeling.",
       "fitReason": "Aderenza alta alla produzione environment, ma richiede almeno cinque anni e presenza a Mumbai.",
@@ -24234,6 +24234,116 @@
       "applicationReadiness": "PARTIAL",
       "materialsFitScore": null,
       "remotePolicy": "Sede Mumbai; modalità remota non indicata."
+    },
+    {
+      "id": "work-upp-houdini-lighting-lookdev-artist-prague",
+      "displayOrder": 262,
+      "area": "work",
+      "score": 4,
+      "fitScore": 4,
+      "priorityScore": 4,
+      "title": "Houdini Lighting / LookDev Artist",
+      "org": "UPP Advertising",
+      "country": "Cechia",
+      "city": "Praga",
+      "location": "Praga, Cechia; collaborazione remota valutata per freelance qualificati",
+      "employmentType": "Full-time in-house; freelance remote considered",
+      "category": "LIGHTING / LOOK DEVELOPMENT / HOUDINI / ADVERTISING VFX",
+      "publishedAt": null,
+      "publishedDateSource": "Data di pubblicazione non esposta dalla fonte ufficiale",
+      "applicationOpenDate": null,
+      "firstSeen": "2026-12-23",
+      "lastVerifiedAt": "2026-12-23T08:09:27+01:00",
+      "sourceCheckedAt": "2026-12-23T08:09:27+01:00",
+      "lastChangedAt": "2026-12-23T08:09:27+01:00",
+      "liveStatus": "LIVE",
+      "applicationStatus": "OPEN",
+      "changeType": "NEW",
+      "changeSummary": "Nuova vacancy ufficiale UPP per lighting e look development Houdini in advertising VFX; Praga in-house, con remoto valutato per freelance esperti.",
+      "tag": "JOB",
+      "isNew": true,
+      "summary": "Lighting e look development fotorealistico in Houdini per commercial AAA, music video e game trailer, con Redshift o Arnold e capacità di slap-comp.",
+      "relevance": "Match diretto con Look Dev Artist e lighting VFX; distinto da Matte Painter shot-based, Environment Generalist e 3D Modeler.",
+      "fitReason": "Forte aderenza a lookdev, lighting e ambienti full-CG; accessibilità migliore grazie alla possibile collaborazione remota freelance, ma livello senior richiesto.",
+      "matchedSkills": [
+        "Houdini",
+        "Lighting",
+        "Look development",
+        "Redshift",
+        "Arnold",
+        "Photoreal rendering",
+        "Shot finishing",
+        "Compositing workflows"
+      ],
+      "gaps": [
+        "Richiesto livello senior, preferibilmente in advertising o produzioni VFX rapide."
+      ],
+      "dealBreakers": [
+        "La modalità principale è full-time in-house a Praga; il remoto è discrezionale e rivolto a freelance qualificati."
+      ],
+      "eligibility": [
+        "Esperienza senior in lighting/lookdev VFX.",
+        "Ottimo inglese e capacità di lavorare in team.",
+        "Portfolio/reel con risultati fotorealistici."
+      ],
+      "requiredExperience": "Livello senior; esperienza in advertising o produzioni VFX fast-paced preferita.",
+      "requiredLanguages": [
+        "Inglese"
+      ],
+      "requiredLanguageLevel": "Professionale",
+      "requiredSoftware": [
+        "Houdini",
+        "Redshift",
+        "Arnold",
+        "Python (plus)",
+        "VEX (plus)"
+      ],
+      "materials": [
+        "CV",
+        "Showreel o portfolio pertinente"
+      ],
+      "materialsFormat": [
+        "Form ufficiale UPP Careers"
+      ],
+      "materialsDeadline": null,
+      "applicationMethod": "FORM",
+      "applicationPortal": "UPP Careers",
+      "requiresAccount": false,
+      "applicationSteps": [
+        "Aprire la vacancy ufficiale.",
+        "Preparare CV e reel mirato a lighting/lookdev Houdini.",
+        "Specificare disponibilità in-house a Praga oppure proposta freelance remota.",
+        "Inviare tramite il form della pagina."
+      ],
+      "sourceType": "OFFICIAL_CAREERS",
+      "sourceUrl": "https://www.upp.cz/careers/houdini-lighting-lookdev-artist/",
+      "canonicalUrl": "https://www.upp.cz/careers/houdini-lighting-lookdev-artist/",
+      "applicationUrl": "https://www.upp.cz/careers/houdini-lighting-lookdev-artist/",
+      "directApplyUrl": "https://www.upp.cz/careers/houdini-lighting-lookdev-artist/",
+      "applicationFeeAmount": 0,
+      "applicationFeeCurrency": null,
+      "deadline": null,
+      "deadlineTimezone": null,
+      "deadlineEuropeRome": null,
+      "daysRemaining": null,
+      "urgency": "NO_DEADLINE",
+      "funding": null,
+      "compensationAmount": null,
+      "compensationCurrency": null,
+      "compensationType": "SALARY",
+      "salaryOrCompensation": "Retribuzione competitiva; importo non pubblicato.",
+      "contactStatus": "AVAILABLE",
+      "contactName": null,
+      "contactRole": "UPP Careers",
+      "contactEmail": "joinupp@upp.cz",
+      "contactPhone": null,
+      "questionsOrContactUrl": "https://www.upp.cz/contact/",
+      "verification": "PRIMARY",
+      "verificationNotes": "Vacancy e form ufficiali UPP verificati il 23 dicembre 2026; pagina Careers ufficiale elenca il ruolo tra le posizioni aperte.",
+      "applicationEffort": "MEDIUM",
+      "applicationReadiness": "PARTIAL",
+      "materialsFitScore": null,
+      "remotePolicy": "Full-time in-house a Praga; collaborazione remota valutata per freelance qualificati."
     }
   ],
   "history": [
@@ -25018,10 +25128,19 @@
       "newItems": 1,
       "closedItems": 1,
       "updatedItems": 0
+    },
+    {
+      "date": "2026-12-23",
+      "activeWork": 154,
+      "activeArt": 12,
+      "activeGraffiti": 9,
+      "newItems": 1,
+      "closedItems": 1,
+      "updatedItems": 0
     }
   ],
   "scanLog": {
-    "lastRunAt": "2026-12-22T07:41:45+01:00",
+    "lastRunAt": "2026-12-23T08:09:27+01:00",
     "workItaly": [
       {
         "name": "EDI Effetti Digitali Italiani — Zoho Recruit",
@@ -25141,9 +25260,9 @@
         "name": "UPP — Careers",
         "url": "https://www.upp.cz/careers/",
         "category": "workInternationalRemote",
-        "status": "SCANNED - OPPORTUNITIES_FOUND",
-        "result": "Matte Painter Film & TV e Senior DMP Artist Advertising riconfermati con form attivo.",
-        "lastCheckedAt": "2026-12-07T07:46:10+01:00"
+        "status": "SCANNED - NEW_OPPORTUNITY",
+        "result": "Matte Painter e Senior DMP riconfermati separatamente; nuova vacancy Houdini Lighting / LookDev senior a Praga con remoto freelance valutabile.",
+        "lastCheckedAt": "2026-12-23T08:09:27+01:00"
       },
       {
         "name": "Magic Lab — Careers",
@@ -25412,10 +25531,10 @@
       {
         "name": "Lightbox Animation — Senior Matte Painter",
         "url": "https://lightbox-animation-studios.jobs.personio.com/job/1305537?language=en",
-        "category": "work",
-        "status": "SCANNED - DEADLINE_TODAY",
-        "result": "ATS ufficiale e Apply attivi; deadline odierna corroborata da WorkAcross.",
-        "lastCheckedAt": "2026-12-22T07:41:45+01:00"
+        "category": "workInternationalRemote",
+        "status": "SCANNED - CLOSED",
+        "result": "Deadline verificata del 22 dicembre trascorsa; record chiuso nonostante il form ATS ancora tecnicamente raggiungibile.",
+        "lastCheckedAt": "2026-12-23T08:09:27+01:00"
       },
       {
         "name": "Outpost VFX — Freelance Senior Environment Generalist",
@@ -25424,6 +25543,14 @@
         "status": "SCANNED - NEW_OPPORTUNITY",
         "result": "Nuova vacancy ufficiale per environment generalist high-end a Mumbai; 5+ anni, Houdini/Maya/Arnold, Mari/Substance.",
         "lastCheckedAt": "2026-12-22T07:41:45+01:00"
+      },
+      {
+        "name": "UPP — Houdini Lighting / LookDev Artist",
+        "url": "https://www.upp.cz/careers/houdini-lighting-lookdev-artist/",
+        "category": "workInternationalRemote",
+        "status": "SCANNED - NEW_OPPORTUNITY",
+        "result": "Nuovo ruolo senior lighting/lookdev Houdini per advertising VFX, in-house a Praga con possibile collaborazione remota freelance.",
+        "lastCheckedAt": "2026-12-23T08:09:27+01:00"
       }
     ],
     "art": [
@@ -25711,9 +25838,9 @@
         "name": "Down the Lane Studios / Culture Focus",
         "url": "https://www.culturefocus.com.au/down-the-lane-residency-2027",
         "category": "art",
-        "status": "SCANNED - OPPORTUNITY_FOUND",
-        "result": "Proroga al 27 dicembre confermata; form Apply Now attivo.",
-        "lastCheckedAt": "2026-12-22T07:41:45+01:00"
+        "status": "SCANNED - DEADLINE_SOON",
+        "result": "Call e Apply Now ancora attivi; chiusura il 27 dicembre 2026 alle 23:59 nel fuso locale del candidato.",
+        "lastCheckedAt": "2026-12-23T08:09:27+01:00"
       }
     ],
     "graffiti": [
@@ -25828,6 +25955,14 @@
         "status": "SCANNED - NO_NEW_HIGH_FIT",
         "result": "Nessuna nuova call internazionale verificata, eleggibile e ad alta pertinenza aggiunta.",
         "lastCheckedAt": "2026-12-22T07:41:45+01:00"
+      },
+      {
+        "name": "General graffiti and mural discovery — 2026-12-23",
+        "url": "https://www.google.com/search?q=official+mural+street+art+open+call+January+2027",
+        "category": "graffiti",
+        "status": "SCANNED - NO_NEW_HIGH_FIT",
+        "result": "Nessuna nuova call internazionale verificata, eleggibile e ad alta pertinenza aggiunta.",
+        "lastCheckedAt": "2026-12-23T08:09:27+01:00"
       }
     ]
   }
